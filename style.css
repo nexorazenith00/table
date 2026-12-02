@@ -1,0 +1,36 @@
+body {
+    margin: 50px;
+    font-family: Jetbrains mono;
+}
+
+table, tr, td {
+    background-color: white;
+    border: 1px solid black;
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+#table {
+    border: 2px solid black;
+    box-shadow: 0 4px 12px;
+}
+.edge {
+    background-color: black;
+    font-weight: bold;
+    border: 1px solid black;
+    color: white;
+}
+
+/* .fred {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+#jane {
+    background-color: yellow;
+    color: black;
+    padding: 10px;
+    text-align: center;
+} */
